@@ -25,7 +25,7 @@
   // The page already works here. Load 3D only when it can help.
   let T;
   try {
-    if (!canvas.getContext("webgl2")) return;
+    if (!canvas.getContext("webgl2")) return fallback();
     T = await import("https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js");
     await document.fonts.load('800 40px Baloo');
   } catch { return fallback(); }
