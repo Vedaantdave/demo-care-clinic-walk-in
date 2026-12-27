@@ -10,6 +10,8 @@ Built by Vedaant Dave with AI assistance, using HTML, CSS, JavaScript and Three.
 - `style.css`: colours, type, layout and phone view
 - `script.js`: clinic hours, week chart, menu and booking form
 - `walk.js`: the 3D scene and the camera path
+- `chat.js`, `chat.css`: the chat assistant
+- `clinic.json`: the facts and simple answers the assistant uses
 - `assets/`: fonts (Baloo 2 and Mukta, SIL Open Font License) and still pictures of the first scene
 
 ## Good to know
