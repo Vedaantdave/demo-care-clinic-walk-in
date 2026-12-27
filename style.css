@@ -43,7 +43,7 @@ h1 { position: absolute; inset: 9svh 0 auto; text-align: center; white-space: no
 .ready #scene { opacity: 1; }
 .ready #poster { visibility: hidden; }
 .stop { position: absolute; left: var(--gutter); bottom: 40px; max-width: 408px; transition: opacity .3s, visibility .3s; }
-.js .stop:not(.on) { opacity: 0; visibility: hidden; }
+.stop:not(.street):not(.on), .js .stop:not(.on) { opacity: 0; visibility: hidden; }
 .street { bottom: 24px; font-size: 20px; line-height: 1.35; }
 .street .actions { margin: 16px 0 8px; }
 .small { font-size: 15px; }
